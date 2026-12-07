@@ -1,4 +1,4 @@
-html { color-scheme: light !important; }
+html { color-scheme: only light !important; forced-color-adjust: none; }
 /* =========================================================
    TUA CONTABILIDADE
    Layout responsivo — celular, tablet e computador
@@ -26,13 +26,14 @@ html { color-scheme: light !important; }
 
 html {
     scroll-behavior: smooth;
-    color-scheme: light;
+    color-scheme: only light;
+    forced-color-adjust: none;
 }
 
 body {
-    color-scheme: light !important;
+    color-scheme: only light !important;
+    forced-color-adjust: none;
     min-width: 320px;
-    color-scheme: light;
     background: #15171d;
     color: var(--white);
     font-family: "DM Sans", Arial, sans-serif;
