@@ -1,4 +1,4 @@
-html { color-scheme: only light !important; forced-color-adjust: none; }
+html { color-scheme: only light !important; forced-color-adjust: none !important; }
 /* =========================================================
    TUA CONTABILIDADE
    Layout responsivo — celular, tablet e computador
@@ -26,13 +26,13 @@ html { color-scheme: only light !important; forced-color-adjust: none; }
 
 html {
     scroll-behavior: smooth;
-    color-scheme: only light;
-    forced-color-adjust: none;
+    color-scheme: only light !important;
+    forced-color-adjust: none !important;
 }
 
 body {
     color-scheme: only light !important;
-    forced-color-adjust: none;
+    forced-color-adjust: none !important;
     min-width: 320px;
     background: #15171d;
     color: var(--white);
@@ -60,18 +60,16 @@ a {
     margin: 0 auto;
     overflow: hidden;
     background-color: #d7a5ac;
-    background-image:
-        radial-gradient(circle at 90% 20%, rgba(255,255,255,.13), transparent 24%),
-        linear-gradient(
-            180deg,
-            #ffffff 0%,
-            #ffffff 9%,
-            #f8eff1 16%,
-            #d7a5ac 25%,
-            #c1848e 36%,
-            #b97d87 55%,
-            #b67580 100%
-        );
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1080' height='3000' viewBox='0 0 1080 3000' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='9%25' stop-color='%23ffffff'/%3E%3Cstop offset='16%25' stop-color='%23f8eff1'/%3E%3Cstop offset='25%25' stop-color='%23d7a5ac'/%3E%3Cstop offset='36%25' stop-color='%23c1848e'/%3E%3Cstop offset='55%25' stop-color='%23b97d87'/%3E%3Cstop offset='100%25' stop-color='%23b67580'/%3E%3C/linearGradient%3E%3CradialGradient id='r' cx='90%25' cy='20%25' r='24%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.13'/%3E%3Cstop offset='100%25' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='1080' height='3000' fill='url(%23g)'/%3E%3Crect width='1080' height='3000' fill='url(%23r)'/%3E%3C/svg%3E");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 1080px) {
+    html,
+    body {
+        background-color: #f8eff1 !important;
+    }
 }
 
 /* -------------------- ANIMAÇÃO DE ENTRADA -------------------- */
@@ -156,11 +154,11 @@ a {
 }
 
 #quem-somos .section-heading h2 {
-    color: #9e5c68;
+    color: #b86f7c;
 }
 
 #quem-somos .section-heading span {
-    background: rgba(158, 92, 104, 0.45);
+    background: rgba(184, 111, 124, 0.45);
 }
 
 
@@ -630,52 +628,5 @@ a {
 @media (max-width: 520px) {
     .hero__logo {
         width: 108%;
-    }
-}
-
-
-/* -------------------- BLOQUEIO DE MODO ESCURO (MOBILE) -------------------- */
-@media (prefers-color-scheme: dark) {
-    html,
-    body,
-    .site,
-    .about__card,
-    .services__card,
-    .testimonial,
-    .contact,
-    .contact-button,
-    .footer {
-        color-scheme: only light !important;
-        forced-color-adjust: none !important;
-        filter: none !important;
-    }
-
-    .site {
-        background-color: #d7a5ac !important;
-        background-image:
-            radial-gradient(circle at 90% 20%, rgba(255,255,255,.13), transparent 24%),
-            linear-gradient(
-                180deg,
-                #ffffff 0%,
-                #ffffff 9%,
-                #f8eff1 16%,
-                #d7a5ac 25%,
-                #c1848e 36%,
-                #b97d87 55%,
-                #b67580 100%
-            ) !important;
-    }
-
-    .about__card {
-        background-color: #8f626a !important;
-    }
-
-    .services__card {
-        background-color: rgba(116, 61, 71, 0.52) !important;
-    }
-
-    .contact-button {
-        background-color: #ffffff !important;
-        color: #a96874 !important;
     }
 }
