@@ -56,6 +56,8 @@ a {
 }
 
 .site {
+    position: relative;
+    isolation: isolate;
     width: min(100%, var(--max-width));
     margin: 0 auto;
     overflow: hidden;
@@ -65,9 +67,27 @@ a {
     background-repeat: no-repeat;
 }
 
+.site__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+}
+
+.site > section,
+.site > footer {
+    position: relative;
+    z-index: 1;
+}
+
 @media (max-width: 1080px) {
     html,
     body {
+        background: #f8eff1 !important;
         background-color: #f8eff1 !important;
     }
 }
@@ -154,11 +174,11 @@ a {
 }
 
 #quem-somos .section-heading h2 {
-    color: #b86f7c;
+    color: #c7828e;
 }
 
 #quem-somos .section-heading span {
-    background: rgba(184, 111, 124, 0.45);
+    background: rgba(199, 130, 142, 0.5);
 }
 
 
