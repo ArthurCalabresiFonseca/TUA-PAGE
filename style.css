@@ -59,7 +59,8 @@ a {
     width: min(100%, var(--max-width));
     margin: 0 auto;
     overflow: hidden;
-    background:
+    background-color: #d7a5ac;
+    background-image:
         radial-gradient(circle at 90% 20%, rgba(255,255,255,.13), transparent 24%),
         linear-gradient(
             180deg,
@@ -153,6 +154,15 @@ a {
     font-weight: 600;
     white-space: nowrap;
 }
+
+#quem-somos .section-heading h2 {
+    color: #9e5c68;
+}
+
+#quem-somos .section-heading span {
+    background: rgba(158, 92, 104, 0.45);
+}
+
 
 /* -------------------- QUEM SOMOS -------------------- */
 
@@ -620,5 +630,52 @@ a {
 @media (max-width: 520px) {
     .hero__logo {
         width: 108%;
+    }
+}
+
+
+/* -------------------- BLOQUEIO DE MODO ESCURO (MOBILE) -------------------- */
+@media (prefers-color-scheme: dark) {
+    html,
+    body,
+    .site,
+    .about__card,
+    .services__card,
+    .testimonial,
+    .contact,
+    .contact-button,
+    .footer {
+        color-scheme: only light !important;
+        forced-color-adjust: none !important;
+        filter: none !important;
+    }
+
+    .site {
+        background-color: #d7a5ac !important;
+        background-image:
+            radial-gradient(circle at 90% 20%, rgba(255,255,255,.13), transparent 24%),
+            linear-gradient(
+                180deg,
+                #ffffff 0%,
+                #ffffff 9%,
+                #f8eff1 16%,
+                #d7a5ac 25%,
+                #c1848e 36%,
+                #b97d87 55%,
+                #b67580 100%
+            ) !important;
+    }
+
+    .about__card {
+        background-color: #8f626a !important;
+    }
+
+    .services__card {
+        background-color: rgba(116, 61, 71, 0.52) !important;
+    }
+
+    .contact-button {
+        background-color: #ffffff !important;
+        color: #a96874 !important;
     }
 }
