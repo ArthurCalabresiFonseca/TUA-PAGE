@@ -185,11 +185,11 @@ a {
 
 @media (max-width: 760px) {
     #quem-somos .section-heading h2 {
-        color: #c9838f;
+        color: #dfa7b1;
     }
 
     #quem-somos .section-heading span {
-        background: rgba(201, 131, 143, 0.5);
+        background: rgba(223, 167, 177, 0.52);
     }
 }
 

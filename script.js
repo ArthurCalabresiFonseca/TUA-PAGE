@@ -182,8 +182,8 @@ if (carousel) {
 
         if (luminance > 205) {
             // Fundo branco / muito claro (ex: celular) -> rosa pastel suave mais escuro
-            if (title) title.style.color = "#c9838f";
-            lines.forEach((line) => (line.style.backgroundColor = "rgba(201, 131, 143, 0.5)"));
+            if (title) title.style.color = "#dfa7b1";
+            lines.forEach((line) => (line.style.backgroundColor = "rgba(223, 167, 177, 0.52)"));
         } else {
             // Fundo já está rosa (ex: PC / tablet) -> rosa bem claro quase branco
             if (title) title.style.color = "#fdf5f7";
