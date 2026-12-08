@@ -174,11 +174,13 @@ a {
 }
 
 #quem-somos .section-heading h2 {
-    color: #c7828e;
+    color: #ebb6c0;
+    mix-blend-mode: multiply;
 }
 
 #quem-somos .section-heading span {
-    background: rgba(199, 130, 142, 0.5);
+    background: #f0c4cc;
+    mix-blend-mode: multiply;
 }
 
 
